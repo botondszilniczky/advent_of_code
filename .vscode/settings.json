@@ -60,6 +60,7 @@
         "format": "cpp",
         "span": "cpp",
         "variant": "cpp",
-        "text_encoding": "cpp"
+        "text_encoding": "cpp",
+        "unordered_set": "cpp"
     }
 }
