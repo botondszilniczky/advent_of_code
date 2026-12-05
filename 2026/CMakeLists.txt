@@ -18,7 +18,7 @@ add_custom_target(copy_resources_2026
     COMMENT "Copying resources into binary directory"
 )
 
-set(executables "01;02;03;04")
+set(executables "01;02;03;04;05")
 
 foreach(exe ${executables})
     add_executable(2026_${exe} src/${exe}.cpp)
